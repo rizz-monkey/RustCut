@@ -6,8 +6,8 @@
 
 **Precision Media Forge — a fast, native Windows media toolkit for converting, cutting, extracting and subtitle work, built with Rust, `egui` and FFmpeg.**
 
-[![CI](https://github.com/robot2006/RustCut/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/robot2006/RustCut/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/robot2006/RustCut?color=e03a3a)](https://github.com/robot2006/RustCut/releases/latest)
+[![CI](https://github.com/rizz-monkey/RustCut/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rizz-monkey/RustCut/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/rizz-monkey/RustCut?color=e03a3a)](https://github.com/rizz-monkey/RustCut/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-e03a3a.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-2021-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4?logo=windows&logoColor=white)](#english)
@@ -73,14 +73,14 @@ The app is **bilingual (English / Hungarian)** and saves your language choice be
 
 ### Download
 
-Prebuilt Windows binaries are published on the [Releases page](https://github.com/robot2006/RustCut/releases/latest).
+Prebuilt Windows binaries are published on the [Releases page](https://github.com/rizz-monkey/RustCut/releases/latest).
 
 ### Building from source
 
 **Requirements:** Windows 10/11 x64, a current stable [Rust](https://rustup.rs/) toolchain (MSVC target), and FFmpeg on `PATH` for running the app.
 
 ```powershell
-git clone https://github.com/robot2006/RustCut.git
+git clone https://github.com/rizz-monkey/RustCut.git
 cd RustCut
 
 # Run from source
@@ -201,14 +201,14 @@ A program **kétnyelvű (magyar / angol)**, és a nyelvválasztást megjegyzi a 
 
 ### Letöltés
 
-Az előre lefordított Windows futtatható fájlok a [Kiadások oldalon](https://github.com/robot2006/RustCut/releases/latest) érhetők el.
+Az előre lefordított Windows futtatható fájlok a [Kiadások oldalon](https://github.com/rizz-monkey/RustCut/releases/latest) érhetők el.
 
 ### Fordítás forrásból
 
 **Szükséges:** Windows 10/11 x64, naprakész stabil [Rust](https://rustup.rs/) toolchain (MSVC target), valamint FFmpeg a `PATH`-ban a futtatáshoz.
 
 ```powershell
-git clone https://github.com/robot2006/RustCut.git
+git clone https://github.com/rizz-monkey/RustCut.git
 cd RustCut
 
 # Futtatás forrásból
